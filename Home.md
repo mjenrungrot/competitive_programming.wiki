@@ -1,1 +1,1 @@
-Welcome to the competitive_programming wiki!
+This page combines the list of algorithms useful for competitive programming!
