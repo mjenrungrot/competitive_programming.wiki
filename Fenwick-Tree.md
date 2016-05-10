@@ -6,5 +6,5 @@ int sum(int n){
   for(int i=n; i > 0; i-=&i&-i) answer += A[i];
   return answer;
 }
-
 ```
+
