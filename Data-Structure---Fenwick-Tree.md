@@ -1,0 +1,1 @@
+**Fenwick Tree** is a data structure that enables us to do following operations within `O(log N)`.
